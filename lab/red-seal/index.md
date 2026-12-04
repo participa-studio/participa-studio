@@ -20,6 +20,8 @@ facts:
   value: The daughters of a good friend, with their keen eye for detail
 - label: My role
   value: Identity design · Naming · Storytelling
+- label: Link
+  value: '[redseal.life](https://redseal.life)'
 - label: Photos
   value: Bernardo vd Schepop; the hull build, Hermanus van Middelkoop; the burgee is an AI simulation
 - label: Licence
