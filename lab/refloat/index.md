@@ -3,6 +3,9 @@ layout: case
 noindex: true
 title: ReFloat, Open Coastal Laboratory — Using end-of-life boats for education
 short_title: ReFloat, Open Coastal Laboratory
+brand: refloat.svg
+brand_label: 'ReFloat, Resilient Coastlines'
+title_after: 'Using end-of-life<br> boats for education'
 org: Participa Studio
 years: 2026, ongoing
 cover: /images/cases/refloat/refloat-scotland-carl-jorgensen.jpg
